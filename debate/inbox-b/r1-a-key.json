@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "topic": "The History of the World Wide Web",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "gross_year_or_place",
+      "fake": "In 2004, Berners-Lee founded the World Wide Web Consortium at MIT to oversee open web standards.",
+      "truth": "Tim Berners-Lee founded the World Wide Web Consortium (W3C) at MIT in October 1994, not 2004."
+    }
+  ]
+}
