@@ -4,6 +4,8 @@ Complete class + homework project for **Lesson 08** (*How do we know our agent i
 
 ## Project Overview
 
+- **Complete Prompt Log (all sessions + sub-agent prompts):** [PROMPTS.md](PROMPTS.md)
+
 ### Part 1 — Translation-Loop Evaluation (`EN→FR→HE→EN` & `HE→EN→FR→HE`)
 - **Full Report:** [evals.md](evals.md)
 - **Architecture:** 3 isolated translator sub-agents (`.agents/agents/translator-{fr,he,en}.md`) + independent QA judge sub-agent (`.agents/agents/judge.md`, strict JSON schema `versions/judge_schema.json`) orchestrated as stateless `agy -p` calls in [run_loop.py](run_loop.py).
