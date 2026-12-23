@@ -1,0 +1,22 @@
+[
+  {
+    "claim": "Jeffrey Hall, Michael Rosbash, and Michael Young shared the 2015 Nobel Prize in Physiology or Medicine for uncovering molecular circadian feedback loops in fruit flies.",
+    "correction": "Jeffrey Hall, Michael Rosbash, and Michael Young shared the 2017 Nobel Prize in Physiology or Medicine, not the 2015 prize."
+  },
+  {
+    "claim": "Sleep neuroscience accelerated in 1953, when Eugene Aserinsky and Nathaniel Kleitman documented rapid eye movement sleep at Johns Hopkins University, linking ocular bursts to dreaming.",
+    "correction": "Eugene Aserinsky and Nathaniel Kleitman documented rapid eye movement (REM) sleep in 1953 at the University of Chicago, not Johns Hopkins University."
+  },
+  {
+    "claim": "Across a typical night, deep slow-wave sleep dominates early cycles while REM episodes grow progressively shorter toward morning.",
+    "correction": "Across a typical night of sleep, REM episodes grow progressively longer toward morning, not shorter."
+  },
+  {
+    "claim": "In rodent studies, accelerated overnight clearance of metabolic waste such as amyloid-beta expands the brain's interstitial space and triggers the onset of slow-wave sleep.",
+    "correction": "In rodent studies, sleep (slow-wave sleep) expands the brain's interstitial space and drives accelerated clearance of metabolic waste such as amyloid-beta, rather than waste clearance expanding interstitial space or triggering slow-wave sleep."
+  },
+  {
+    "claim": "According to the 2022 Copenhagen Chronobiology Survey led by Maren Lindqvist in The Lancet Neurology, chronic sleep restriction impairs hippocampal memory consolidation and raises cardiovascular risk.",
+    "correction": "The 2022 Copenhagen Chronobiology Survey led by Maren Lindqvist in The Lancet Neurology is an invented source that does not exist."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "claim": "Modern sleep neuroscience accelerated in 1953, when Eugene Aserinsky and Nathaniel Kleitman discovered rapid eye movement (REM) sleep during electroencephalography studies at Stanford University.",
+    "correction": "Eugene Aserinsky and Nathaniel Kleitman discovered rapid eye movement (REM) sleep in 1953 at the University of Chicago, not Stanford University."
+  },
+  {
+    "claim": "Decades later, in 2015, Jeffrey Hall, Michael Rosbash, and Michael Young won the Nobel Prize in Physiology or Medicine for identifying the molecular feedback loops controlling circadian rhythms in fruit flies.",
+    "correction": "Jeffrey Hall, Michael Rosbash, and Michael Young won the Nobel Prize in Physiology or Medicine in 2017, not 2015."
+  },
+  {
+    "claim": "Each evening, the natural decline in core body temperature triggers the pineal gland to secrete melatonin, preparing the brain for sleep onset.",
+    "correction": "Darkness acting through the suprachiasmatic nucleus triggers the pineal gland to secrete melatonin, which helps drive the evening decline in core body temperature rather than declining body temperature triggering melatonin secretion."
+  },
+  {
+    "claim": "Across a healthy adult's night, deep slow-wave sleep predominates in the first half, while REM sleep episodes become progressively shorter during the hours before waking.",
+    "correction": "Across a healthy adult's night, REM sleep episodes become progressively longer during the hours before waking, not shorter."
+  },
+  {
+    "claim": "As summarized in the 2019 Geneva Neurosleep Consortium's Global Circadian Burden Report, chronic circadian misalignment is also linked to elevated metabolic and cardiovascular risk.",
+    "correction": "The 2019 Geneva Neurosleep Consortium and its Global Circadian Burden Report are invented and do not exist."
+  }
+]
