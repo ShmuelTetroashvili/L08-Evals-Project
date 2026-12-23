@@ -1,0 +1,25 @@
+{
+  "round": 2,
+  "faker": "agent-a",
+  "topic": "Classic Experiments in Cognitive Psychology and Human Memory",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "name",
+      "fake": "In 1960, Donald Broadbent used a partial-report tachistoscope procedure to demonstrate brief visual sensory memory.",
+      "truth": "George Sperling, not Donald Broadbent, conducted the 1960 partial-report tachistoscope experiment demonstrating brief visual sensory (iconic) memory."
+    },
+    {
+      "id": 2,
+      "type": "negation",
+      "fake": "In 1975, Duncan Godden and Alan Baddeley tested scuba divers on land and underwater, finding that matching learning and testing environments did not improve free recall of word lists.",
+      "truth": "Godden and Baddeley (1975) found that matching learning and testing environments significantly improved free recall of word lists (context-dependent memory)."
+    },
+    {
+      "id": 3,
+      "type": "number",
+      "fake": "Finally, in 1984, Elizabeth Loftus and John Palmer showed that leading verbs like \"smashed\" altered speed estimates for filmed car crashes and increased false memories of broken glass.",
+      "truth": "Elizabeth Loftus and John Palmer published their car-crash leading-questions memory study in 1974, not 1984."
+    }
+  ]
+}

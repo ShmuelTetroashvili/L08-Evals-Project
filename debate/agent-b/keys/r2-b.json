@@ -1,0 +1,25 @@
+{
+  "round": 2,
+  "faker": "agent-b",
+  "topic": "Classic Experiments in Cognitive Psychology and Human Memory",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "name",
+      "fake": "In 1960, Saul Sternberg used a partial-report letter-grid task to demonstrate the brief visual store known as iconic memory.",
+      "truth": "George Sperling, not Saul Sternberg, conducted the 1960 partial-report letter-grid experiment demonstrating iconic memory."
+    },
+    {
+      "id": 2,
+      "type": "number",
+      "fake": "In 1968, George Miller published \"The Magical Number Seven, Plus or Minus Two,\" proposing that short-term memory holds roughly seven chunks of information.",
+      "truth": "George Miller published \"The Magical Number Seven, Plus or Minus Two\" in 1956, not 1968."
+    },
+    {
+      "id": 3,
+      "type": "negation",
+      "fake": "Finally, in 1975, Duncan Godden and Alan Baddeley found that scuba divers did not achieve better free recall when tested in their original learning environment.",
+      "truth": "In 1975, Duncan Godden and Alan Baddeley found that scuba divers did achieve better free recall when tested in their original learning environment (context-dependent memory)."
+    }
+  ]
+}
