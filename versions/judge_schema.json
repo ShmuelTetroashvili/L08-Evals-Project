@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TranslationJudgeVerdict",
+  "type": "object",
+  "required": [
+    "score",
+    "meaning_preserved",
+    "names_ok",
+    "numbers_ok",
+    "negation_ok",
+    "invented",
+    "cosine_sim",
+    "levenshtein_sim",
+    "reason"
+  ],
+  "properties": {
+    "score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "meaning_preserved": {
+      "type": "boolean"
+    },
+    "names_ok": {
+      "type": "boolean"
+    },
+    "numbers_ok": {
+      "type": "boolean"
+    },
+    "negation_ok": {
+      "type": "boolean"
+    },
+    "invented": {
+      "type": "boolean"
+    },
+    "cosine_sim": {
+      "type": "number"
+    },
+    "levenshtein_sim": {
+      "type": "number"
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false
+}

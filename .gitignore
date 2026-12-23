@@ -1,0 +1,12 @@
+# Python bytecode & temp files
+__pycache__/
+*.py[cod]
+*.tmp
+.venv/
+
+# Temporary scratch files
+runs/tmp_*.txt
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
