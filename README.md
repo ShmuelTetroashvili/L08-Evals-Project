@@ -4,7 +4,7 @@ Complete class + homework project for **Lesson 08** (*How do we know our agent i
 
 ## Project Overview
 
-- **Complete Prompt Log (all sessions + sub-agent prompts):** [PROMPTS.md](PROMPTS.md)
+- **Chronological Prompt Logs (all stages + agent prompts):** [prompts/](prompts/)
 
 ### Part 1 — Translation-Loop Evaluation (`EN→FR→HE→EN` & `HE→EN→FR→HE`)
 - **Full Report:** [evals.md](evals.md)
