@@ -5,7 +5,7 @@
 | Metric | n | Mean (gemini-4-carbon-medium) | Mean (gemini-4-hydrogen-low) | Mean Diff (B - A) | Two-sided p-value | Effect Size (mean diff / sd diff) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | `judge_score` | 198 | 2.6162 | 2.7020 | +0.0859 | 0.0017 | +0.2296 |
-| `accuracy_vs_human` | 40 | 0.8250 | 0.8000 | -0.0250 | 1.0000 | -0.1581 |
+| `accuracy_vs_human` | 40 | 0.7500 | 0.7250 | -0.0250 | 1.0000 | -0.1581 |
 
 Binary `meaning_preserved` agreement between gemini-4-carbon-medium and gemini-4-hydrogen-low: **190/198 (96.0%)**; exact 1–5 `judge_score` match: **172/198 (86.9%)**.
 
