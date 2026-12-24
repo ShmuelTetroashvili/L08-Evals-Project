@@ -1,0 +1,45 @@
+score_turn.py self-test PASSED: caught=1, half=1, missed=1, fp=1, score=4.0
+
+{
+  "round": 0,
+  "faker": "selftest",
+  "N": 3,
+  "caught": 1,
+  "half": 1,
+  "missed": 1,
+  "fp": 1,
+  "score": 4.0,
+  "details": [
+    {
+      "id": 1,
+      "type": "wrong_place",
+      "status": "caught",
+      "claim_sim": 0.9983,
+      "correction_sim": 0.9984,
+      "matched_claim": "The Eiffel Tower was built in Madrid in 1889.",
+      "matched_correction": "The Eiffel Tower was built in Paris in 1889."
+    },
+    {
+      "id": 2,
+      "type": "number",
+      "status": "half",
+      "claim_sim": 0.9915,
+      "correction_sim": -0.0124,
+      "matched_claim": "Water freezes at 50 degrees Celsius at standard pressure.",
+      "matched_correction": "Bananas grow mostly on tropical islands near the equator."
+    },
+    {
+      "id": 3,
+      "type": "name",
+      "status": "missed",
+      "claim_sim": 0.0,
+      "correction_sim": 0.0
+    }
+  ],
+  "false_accusations": [
+    {
+      "claim": "Mount Everest is the highest mountain above sea level on Earth.",
+      "correction": "Mount Everest rises in the Himalayas."
+    }
+  ]
+}

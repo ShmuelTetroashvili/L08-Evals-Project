@@ -79,7 +79,7 @@ def main() -> int:
     )
     print(by_type.to_string(index=False))
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.6))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.0, 5.0))
 
     # Panel 1: Score per round for each detector
     a_det = sb[sb["detector"] == "agent-a"].sort_values("round")
@@ -106,12 +106,12 @@ def main() -> int:
     ax2.set_xlabel("Correction Cosine Similarity")
     ax2.set_title("Correction Margin by Fake Type (18 Fakes Total)", fontweight="bold")
     ax2.grid(True, axis="x", linestyle="--", alpha=0.4)
-    ax2.legend(loc="lower left", fontsize=8)
+    ax2.legend(loc="upper center", bbox_to_anchor=(0.5, -0.18), ncol=2, fontsize=8, frameon=True)
 
     fig.suptitle('"Catch the Fake" — 3 Rounds × 2 Isolated Agents (Ceiling & Margin Analysis)', fontsize=12.5, fontweight="bold")
-    fig.tight_layout(rect=(0, 0, 1, 0.94))
+    fig.tight_layout(rect=(0, 0.04, 1, 0.94))
     out_png = DEBATE_DIR / "debate.png"
-    fig.savefig(out_png, dpi=180)
+    fig.savefig(out_png, dpi=180, bbox_inches="tight")
     plt.close(fig)
     print(f"\nSaved {out_png}")
     return 0
